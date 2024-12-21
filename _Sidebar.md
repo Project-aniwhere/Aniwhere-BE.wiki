@@ -1,6 +1,7 @@
 ### 기술적 경험
 
 - [RestTemplate vs WebClient](https://github.com/Project-aniwhere/Aniwhere-BE/wiki/RestTemplate-vs-WebClient)
+- [Redis Transaction](https://github.com/Project-aniwhere/Aniwhere-BE/wiki/Redis-Transaction)
 
 ### 좋은 코드를 위한 노력
 
