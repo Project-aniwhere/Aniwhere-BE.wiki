@@ -1,6 +1,6 @@
 ### 기술적 경험
 
-- [RestTemplate-vs-WebClient](https://github.com/Project-aniwhere/Aniwhere-BE/wiki/RestTemplate-vs-WebClient)
+- [RestTemplate vs WebClient](https://github.com/Project-aniwhere/Aniwhere-BE/wiki/RestTemplate-vs-WebClient)
 
 ### 좋은 코드를 위한 노력
 
