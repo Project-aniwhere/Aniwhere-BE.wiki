@@ -1,1 +1,0 @@
-### 백엔드에서 발급해주는 JWT(Json Web Token)를 Cookie로 보내주는 이유
