@@ -6,6 +6,6 @@
 ### 좋은 코드를 위한 노력
 
 - [API 응답](https://github.com/Project-aniwhere/Aniwhere-BE/wiki/%08API-%EC%9D%91%EB%8B%B5-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85-%EC%A0%95%EB%A6%AC)
-- [JWT(Json Web Token)과 커스텀 어노테이션을 활용한 코드 개선](https://github.com/Project-aniwhere/Aniwhere-BE/wiki/JWT(Json-Web-Token)%EA%B3%BC-%EC%BB%A4%EC%8A%A4%ED%85%80-%EC%96%B4%EB%85%B8%ED%85%8C%EC%9D%B4%EC%85%98%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%BD%94%EB%93%9C-%EA%B0%9C%EC%84%A0)
+- [커스텀 어노테이션과 ArgumentResolver를 활용한 인증 체크 개선](https://github.com/Project-aniwhere/Aniwhere-BE/wiki/JWT(Json-Web-Token)%EA%B3%BC-%EC%BB%A4%EC%8A%A4%ED%85%80-%EC%96%B4%EB%85%B8%ED%85%8C%EC%9D%B4%EC%85%98%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%BD%94%EB%93%9C-%EA%B0%9C%EC%84%A0)
 
 
