@@ -76,3 +76,24 @@ public class LoginUserArgumentResolver implements HandlerMethodArgumentResolver 
 	}
 }
 ```
+
+- 위와 같이 커스텀한 ArgumentResolver를 등록해줘야 한다.
+
+```java
+@Configuration
+public class WebConfig implements WebMvcConfigurer {
+
+	private final LoginUserArgumentResolver loginUserArgumentResolver;
+
+	public WebConfig(LoginUserArgumentResolver loginUserArgumentResolver) {
+		this.loginUserArgumentResolver = loginUserArgumentResolver;
+	}
+
+        // ...
+
+	@Override
+	public void addArgumentResolvers(List<HandlerMethodArgumentResolver> resolvers) {
+		resolvers.add(loginUserArgumentResolver);
+	}
+}
+```
