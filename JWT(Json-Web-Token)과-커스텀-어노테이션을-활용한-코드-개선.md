@@ -36,8 +36,43 @@
 - 프론트엔드는 실제로 필요한 리뷰 데이터만을 전송할 수 있게 됩니다.
 - 서버 측에서 안전하고 신뢰할 수 있는 사용자 정보 처리가 가능합니다.
 
-# 💡 깨달은 교훈
+# 💡 핵심 코드
 
-- 불필요한 데이터 전송은 보안 위험을 초래할 수 있다는 것을 알게 되었습니다.
-- 프론트엔드와 백엔드 간의 명확한 책임 분리가 중요하다는 것을 알게 되었습니다.
-- API 설계 시 보안과 데이터 무결성에 대해 더 깊이 고민할 수 있었습니다.
+```java
+@Target(ElementType.PARAMETER)        // 파라미터에만 사용
+@Retention(RetentionPolicy.RUNTIME)   // 리플렉션 등을 활용할 수 있도록 런타임까지 어노테이션 정보가 남아있음
+public @interface LoginUser {
+}
+```
+
+- 현재 로그인한 사용자 정보를 메서드 파라미터로 자동 주입을 받고자 커스텀 어노테이션을 작성했습니다.
+- 만든 어노테이션을 사용하려면 ArgumentResolver를 구현해야 한다.
+
+```java
+@Component
+public class LoginUserArgumentResolver implements HandlerMethodArgumentResolver {
+
+        // @LoginUser 어노테이션이 파라미터에 있는가?
+	@Override
+	public boolean supportsParameter(MethodParameter parameter) {
+		boolean hasParameterAnnotation = parameter.hasParameterAnnotation(LoginUser.class);
+		boolean hasLongParameterType = parameter.getParameterType().isAssignableFrom(Long.class);
+		return hasLongParameterType & hasParameterAnnotation;
+	}
+
+        // 컨트롤러 호출 직전에 필요한 파라미터 정보를 생성한다.
+	@Override
+	public Object resolveArgument(MethodParameter parameter, ModelAndViewContainer mavContainer, NativeWebRequest webRequest, WebDataBinderFactory binderFactory) throws Exception {
+		Authentication authentication = SecurityContextHolder.getContext().getAuthentication();
+		checkAuthenticated(authentication);
+		JwtAuthentication jwtAuthentication = (JwtAuthentication) authentication.getPrincipal();
+		return jwtAuthentication.userId();
+	}
+
+	private void checkAuthenticated(Authentication authentication) {
+		if(Objects.isNull(authentication)) {
+			throw new UserException(UNAUTHORIZED);
+		}
+	}
+}
+```
