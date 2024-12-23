@@ -2,7 +2,7 @@
 
 - [RestTemplate vs WebClient](https://github.com/Project-aniwhere/Aniwhere-BE/wiki/RestTemplate-vs-WebClient)
 - [Redis Transaction](https://github.com/Project-aniwhere/Aniwhere-BE/wiki/Redis-Transaction)
-- [JPA 동시성 이슈]()
+- [JPA 동시성 이슈](https://github.com/Project-aniwhere/Aniwhere-BE/wiki/%EC%97%90%ED%94%BC%EC%86%8C%EB%93%9C%EB%B3%84-%EB%A6%AC%EB%B7%B0-CRUD-%EA%B5%AC%ED%98%84%EC%8B%9C-%EB%A7%88%EC%A3%BC%ED%96%88%EB%8D%98-%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%9D%B4%EC%8A%88)
 
 ### 좋은 코드를 위한 노력
 
