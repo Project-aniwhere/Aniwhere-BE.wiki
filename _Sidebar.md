@@ -2,7 +2,6 @@
 
 - [RestTemplate vs WebClient](https://github.com/Project-aniwhere/Aniwhere-BE/wiki/RestTemplate-vs-WebClient)
 - [Redis Transaction](https://github.com/Project-aniwhere/Aniwhere-BE/wiki/Redis-Transaction)
-- [stream은 가급적 지양하는 것이 좋다]() 
 
 ### 좋은 코드를 위한 노력
 
