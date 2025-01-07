@@ -3,6 +3,7 @@
 - [Redis Transaction](https://github.com/Project-aniwhere/Aniwhere-BE/wiki/Redis-Transaction)
 - [Lettuce vs Redisson]
 - [Lettuce Redis를 활용한 애니 찜 동시성 제어 구현기]
+- [Redis 장애 대응 전략 구성 - Master - Slave 구성]
 
 ### Spring
 
